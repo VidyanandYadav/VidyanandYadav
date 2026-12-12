@@ -15,14 +15,20 @@
 
 ## 👨‍💻 About Me
 
-I'm a **final-year Computer Science & Engineering student at CSJMU**, passionate about transforming data into insights and building intelligent applications.
+I'm **Vidyanand Yadav**, a final-year Computer Science & Engineering student at **Chhatrapati Shahu Ji Maharaj University (CSJMU), Kanpur**, with a passion for Data Science, Machine Learning and Artificial Intelligence.
 
-- 🎓 B.Tech CSE · 2023–2027
-- 🧠 Building RAG systems, predictive models and AI-powered applications.
-- 📊 Exploring statistical modeling, explainable AI and reinforcement learning.
-- 🤝 Open to internships, research and collaborations.
+I enjoy working at the intersection of **data, mathematics and software engineering** — uncovering patterns, experimenting with algorithms and transforming ideas into intelligent, practical applications.
 
-> Learn with curiosity. Build with purpose. Evaluate with evidence.
+- 🎓 Pursuing B.Tech in Computer Science & Engineering (2023–2027).
+- 📊 Passionate about exploratory data analysis, statistical modeling and predictive analytics.
+- 🤖 Building end-to-end machine learning applications, from data preprocessing to API deployment.
+- 🧠 Developing Generative AI applications using RAG, semantic search and large language models.
+- 📈 Exploring financial machine learning, reinforcement learning and explainable AI.
+- ⚙️ Strengthening my knowledge of deep learning, model optimization and MLOps.
+- 🔬 Interested in applied AI research, reproducible experiments and evidence-driven solutions.
+- 🤝 Open to internships, research opportunities and open-source collaborations.
+
+> **My philosophy:** Think analytically. Build intelligently. Learn continuously.
 
 ## ⚡ Tech Stack
 
