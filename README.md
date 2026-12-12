@@ -1,351 +1,180 @@
-
-<!-- ═══════════════════════════════════════════════════════ -->
-<!--               VIDYANAND YADAV | GITHUB PROFILE         -->
-<!-- ═══════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0f172a,60:164e63,100:0891b2&height=260&section=header&text=Vidyanand%20Yadav&fontSize=58&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=DATA%20SCIENCE%20%E2%80%A2%20MACHINE%20LEARNING%20%E2%80%A2%20PYTHON&descSize=17&descAlignY=55&descColor=67e8f9"/>
+<img width="100%" alt="Vidyanand Yadav — Data Science and AI" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:164e63,100:0891b2&height=230&section=header&text=Vidyanand%20Yadav&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=DATA%20SCIENCE%20%7C%20AI%20ENGINEERING%20%7C%20MACHINE%20LEARNING&descSize=16&descAlignY=56&animation=fadeIn"/>
 
-<!-- ANIMATED INTRODUCTION -->
-<a href="https://github.com/VidyanandYadav">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&repeat=true&width=750&height=65&lines=Transforming+Data+into+Intelligence;Building+Intelligent+ML+Solutions;Exploring+Patterns+Beyond+Numbers;Turning+Curiosity+into+Code;Learn.+Build.+Innovate.+Repeat." alt="Typing Animation"/>
-</a>
+<img alt="Research, build, evaluate" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=0891B2&center=true&vCenter=true&width=650&lines=Building+intelligent+systems;From+raw+data+to+deployed+applications;Exploring+RAG+%7C+ML+%7C+Explainable+AI;Research.+Build.+Evaluate.+Iterate."/>
 
-<br/>
+**Final-year Computer Science student · Aspiring Data Scientist · AI application developer**
 
-<!-- PROFILE BADGES -->
-<img src="https://komarev.com/ghpvc/?username=VidyanandYadav&label=PROFILE+VIEWS&color=0891b2&style=for-the-badge" alt="Profile Views"/>
-<a href="https://github.com/VidyanandYadav?tab=followers">
-  <img src="https://img.shields.io/github/followers/VidyanandYadav?style=for-the-badge&logo=github&label=Followers&color=0891b2&labelColor=0f172a" alt="Followers"/>
-</a>
-<a href="https://github.com/VidyanandYadav?tab=repositories">
-  <img src="https://img.shields.io/github/stars/VidyanandYadav?style=for-the-badge&logo=github&label=Total%20Stars&color=0891b2&labelColor=0f172a" alt="Stars"/>
-</a>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white)](https://vidyanand-portfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vidyanand-yadav-481109322)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/vidyanandyadav)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepuprince91@gmail.com)
 
-<br/><br/>
-
-<!-- SOCIAL LINKS -->
-<a href="https://linkedin.com/in/vidyanand-yadav-481109322">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://www.kaggle.com/vidyanandyadav">
-  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-<a href="mailto:deepuprince91@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<i>From raw data to meaningful insights — one line of code at a time.</i>
+[![Profile views](https://komarev.com/ghpvc/?username=VidyanandYadav&color=0891b2&style=flat-square)](https://github.com/VidyanandYadav)
+[![Followers](https://img.shields.io/github/followers/VidyanandYadav?style=flat-square&color=0891b2)](https://github.com/VidyanandYadav?tab=followers)
 
 </div>
 
-<!-- ANIMATED DIVIDER -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## 01 / About me
 
-## 👨‍💻 About Me
+I build data-driven applications that connect statistical thinking, machine learning and software engineering. My projects span retrieval-augmented generation, financial ML research, predictive APIs and interactive analytics.
 
-I'm **Vidyanand Yadav**, a Computer Science Engineering student and aspiring Data Scientist passionate about the intersection of **data, mathematics, and intelligent systems**.
+- **Education:** B.Tech CSE, Chhatrapati Shahu Ji Maharaj University, Kanpur (2023–2027).
+- **Focus:** Applied ML, document intelligence, explainable AI and end-to-end application development.
+- **Exploring:** Reliable RAG evaluation, reinforcement learning and MLOps.
+- **Open to:** Data science and AI internships, research and open-source collaboration.
 
-I enjoy uncovering hidden patterns in complex datasets, developing machine learning models, and transforming analytical insights into practical solutions.
-
-My approach combines analytical thinking, curiosity, and continuous learning to solve meaningful real-world problems.
-
-```python
-class DataScientist:
-
-    def __init__(self):
-        self.name = "Vidyanand Yadav"
-        self.location = "India"
-        self.education = "B.Tech in Computer Science"
-        self.role = "Aspiring Data Scientist"
-
-        self.languages = [
-            "Python", "SQL", "R", "Java", "C"
-        ]
-
-        self.interests = [
-            "Data Science",
-            "Machine Learning",
-            "Artificial Intelligence",
-            "Statistical Analysis",
-            "Data Visualization"
-        ]
-
-        self.currently_learning = [
-            "Deep Learning",
-            "Feature Engineering",
-            "Model Deployment",
-            "MLOps"
-        ]
-
-    def mission(self):
-        return "Transform data into meaningful impact."
-
-    def say_hi(self):
-        print("Thanks for visiting my profile!")
-
-
-me = DataScientist()
-me.say_hi()
-```
-
-<br/>
-
-- 🔭 **Currently working on:** Real-world ML projects and exploratory data analysis.
-- 🌱 **Currently exploring:** Deep learning, feature engineering and model deployment.
-- 🧠 **Interested in:** Predictive analytics, statistical modeling and AI.
-- 🤝 **Open to:** Internships, research opportunities and open-source collaborations.
-- 💬 **Ask me about:** Python, Pandas, data visualization and machine learning.
-- ⚡ **Philosophy:** Stay curious, think analytically, and never stop building.
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## ⚡ Technical Arsenal
-
-<div align="center">
-
-### `01` — Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,r,java,c,mysql,md&theme=dark" alt="Programming Languages"/>
-
-<br/><br/>
-
-### `02` — Data Science & Machine Learning
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics-164E63?style=for-the-badge&logo=python&logoColor=white)
-
-### `03` — Data Visualization & Business Intelligence
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3C7EBB?style=for-the-badge&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-
-### `04` — Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark"/>
-
-<br/><br/>
-
-### `05` — Development Environment & Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
-
-<br/><br/>
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🧬 My Data Science Workflow
-
-```mermaid
-flowchart LR
-    A[Data Collection] --> B[Data Cleaning]
-    B --> C[Exploratory Analysis]
-    C --> D[Feature Engineering]
-    D --> E[Model Training]
-    E --> F[Model Evaluation]
-    F --> G[Deployment]
-    G --> H[Monitoring]
-    H -. Feedback .-> D
-
-    classDef stage fill:#0f172a,stroke:#22d3ee,color:#ffffff,stroke-width:2px;
-    class A,B,C,D,E,F,G,H stage;
-```
-
-<div align="center">
-
-**Collect → Understand → Engineer → Predict → Evaluate → Improve**
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🚀 Project Portfolio
-
-<!--
-Replace this section with your actual featured projects.
-Include repository links, datasets, technologies, and measurable results.
--->
+## 02 / Flagship engineering projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Machine Learning
+### 🧠 EKIS — Knowledge Intelligence
 
-Exploring predictive modeling, supervised and unsupervised learning, model evaluation and optimization.
+Multi-document RAG platform with semantic retrieval, page-level citations, research-paper comparison and workspace-based access control.
 
-`Python` `Scikit-learn` `Machine Learning`
+`Gemini` `ChromaDB` `FastAPI` `MySQL` `Docker`
+
+[**Explore repository ↗**](https://github.com/VidyanandYadav/Document-Intelligence-Platform)
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Exploratory Data Analysis
+### 📈 AI Trading Intelligence
 
-Discovering trends, relationships and actionable insights from structured datasets.
+Research and paper-trading system combining supervised ML, PPO, backtesting, risk controls and SHAP explanations.
 
-`Pandas` `NumPy` `Seaborn`
+`XGBoost` `PyTorch` `Gymnasium` `SHAP`
+
+[**Repository ↗**](https://github.com/VidyanandYadav/AI-Trading-Intelligence) · [**Dashboard ↗**](https://ai-trading-intelligence-wglgmwbnffb8ktokyzsvos.streamlit.app/)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td valign="top">
 
-### 📈 Business Intelligence
+### 🎙️ Smart Office Assistant
 
-Transforming complex datasets into meaningful visualizations and analytical reports.
+Meeting audio transcription, structured summaries, action items, follow-up email generation and meeting Q&A.
 
-`Power BI` `Excel` `SQL`
+`Python` `Gemini` `Streamlit` `SMTP`
+
+[**Explore repository ↗**](https://github.com/VidyanandYadav/Smart-Office-Assistant)
 
 </td>
-<td width="50%" valign="top">
+<td valign="top">
 
-### 🧠 Deep Learning Exploration
+### ⚙️ Insurance Premium Predictor
 
-Exploring neural networks, deep learning architectures and intelligent systems.
+ML classification pipeline with a REST prediction API, validated inputs and a separate interactive frontend.
 
-`Python` `TensorFlow` `Deep Learning`
+`Scikit-learn` `FastAPI` `Pydantic` `Streamlit`
+
+[**Explore repository ↗**](https://github.com/VidyanandYadav/Insurance-Premium-Predictor)
 
 </td>
 </tr>
 </table>
 
+### Research spotlight — AI Trading Intelligence
+
+| 56 engineered features | 202 reported passing tests | 5 market ETFs |
+| :---: | :---: | :---: |
+| Feature engineering | Software testing | Historical research |
+
+The project compares ML strategies with conventional benchmarks under transaction costs and risk constraints. These figures are documented in the [project README](https://github.com/VidyanandYadav/AI-Trading-Intelligence/blob/main/README.md); simulated results are not guarantees of future performance.
+
+### More applied work
+
+| Project | Focus |
+|---|---|
+| [Email Spam Classifier](https://github.com/VidyanandYadav/Email-Spam-Classifier) | NLP preprocessing and text classification |
+| [Image Feature-Based Prediction](https://github.com/VidyanandYadav/Image-Feature-Based-Prediction) | OpenCV features and regression on simulated targets · [Demo](https://image-feature-based-prediction-d5uecvhexyzhxlcfj4t2j5.streamlit.app/) |
+| [Startup Funding Dashboard](https://github.com/VidyanandYadav/startup-dashboard) | Interactive investment trend analytics |
+| [UIDAI Datathon 2026](https://github.com/VidyanandYadav/UIDAI) | Aadhaar enrolment data analysis |
+| [100 Days of Machine Learning](https://github.com/VidyanandYadav/100-days-of-machine-learning) | Structured ML learning |
+| [Personal Portfolio](https://github.com/VidyanandYadav/vidyanand-portfolio) | Next.js, TypeScript and Tailwind CSS |
+
+## 03 / Technology stack
+
 <div align="center">
 
-<a href="https://github.com/VidyanandYadav?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+**Languages & engineering**
+
+<img alt="Python, R, Java, C, TypeScript, Git, Docker" src="https://skillicons.dev/icons?i=python,r,java,c,ts,git,docker&theme=dark"/>
+
+**Machine learning & AI**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-0f172a?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![PyTorch](https://img.shields.io/badge/PyTorch-0f172a?style=for-the-badge&logo=pytorch&logoColor=EE4C2C)
+![XGBoost](https://img.shields.io/badge/XGBoost-0f172a?style=for-the-badge)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0f172a?style=for-the-badge&logo=tensorflow)
+![Gemini](https://img.shields.io/badge/Gemini-0f172a?style=for-the-badge&logo=googlegemini)
+![RAG](https://img.shields.io/badge/RAG-0f172a?style=for-the-badge)
+![SHAP](https://img.shields.io/badge/SHAP-0f172a?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-0f172a?style=for-the-badge&logo=opencv)
+
+**Data & visualization**
+
+![Pandas](https://img.shields.io/badge/Pandas-0f172a?style=for-the-badge&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-0f172a?style=for-the-badge&logo=numpy)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0f172a?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-0f172a?style=for-the-badge)
+![Plotly](https://img.shields.io/badge/Plotly-0f172a?style=for-the-badge&logo=plotly)
+![Power BI](https://img.shields.io/badge/Power_BI-0f172a?style=for-the-badge)
+![Excel](https://img.shields.io/badge/Excel-0f172a?style=for-the-badge)
+
+**APIs, databases & applications**
+
+<img alt="FastAPI, MySQL, PostgreSQL, SQLite, React, Next.js, Tailwind" src="https://skillicons.dev/icons?i=fastapi,mysql,postgres,sqlite,react,nextjs,tailwind&theme=dark"/>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-0f172a?style=for-the-badge&logo=streamlit)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-0f172a?style=for-the-badge)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0f172a?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-0f172a?style=for-the-badge&logo=jupyter)
+![Vercel](https://img.shields.io/badge/Vercel-0f172a?style=for-the-badge&logo=vercel)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## 04 / How I approach problems
 
-## 📊 GitHub Analytics
+```mermaid
+flowchart LR
+ A[Problem] --> B[Data and EDA]
+ B --> C[Features]
+ C --> D[Model]
+ D --> E[Evaluation]
+ E --> F[Application]
+ E -. Iterate .-> C
+```
+
+I value reproducible experiments, clear baselines, honest evaluation and usable interfaces over impressive-looking metrics alone.
+
+## 05 / GitHub activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VidyanandYadav&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=C9D1D9&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Stats"/>
+<img width="48%" alt="GitHub statistics" src="https://github-readme-stats-eight-theta.vercel.app/api?username=VidyanandYadav&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="48%" alt="Contribution streak" src="https://streak-stats.demolab.com?user=VidyanandYadav&theme=tokyonight&hide_border=true"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=VidyanandYadav&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+<img width="60%" alt="Repository language distribution" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VidyanandYadav&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br/><br/>
-
-<img width="60%" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=VidyanandYadav&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&langs_count=8" alt="Top Languages"/>
+<img width="100%" alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=VidyanandYadav&theme=tokyo-night&hide_border=true&area=true"/>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+## 06 / Learning in public
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VidyanandYadav&bg_color=0D1117&color=22D3EE&line=06B6D4&point=FFFFFF&area=true&area_color=164E63&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution Graph"/>
-
-</div>
-
-<!--
-OPTIONAL CONTRIBUTION SNAKE
-Enable this after configuring the GitHub Actions workflow.
-
-## 🐍 Watch My Contributions Get Eaten
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VidyanandYadav/VidyanandYadav/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VidyanandYadav/VidyanandYadav/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/VidyanandYadav/VidyanandYadav/output/github-contribution-grid-snake.svg"/>
-</picture>
-</div>
--->
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🎯 Learning & Development Journey
-
-| Domain | Areas of Focus | Status |
-|:---|:---|:---:|
-| 🐍 Programming | Python, SQL, problem solving | 🟢 Established |
-| 📊 Data Analysis | Pandas, NumPy, data cleaning | 🟢 Established |
-| 📉 Visualization | Matplotlib, Seaborn, Power BI | 🟢 Practicing |
-| 📐 Mathematics | Statistics, probability | 🟢 Practicing |
-| 🤖 Machine Learning | Regression, classification, clustering | 🔵 Developing |
-| ⚙️ Feature Engineering | Feature selection, transformation | 🔵 Developing |
-| 🧠 Deep Learning | Neural networks, TensorFlow | 🟡 Exploring |
-| 🚀 MLOps | Model deployment, monitoring | 🟡 Exploring |
-| 🌐 Big Data | Spark, Hadoop | ⚪ Planned |
+[Data Science Journey](https://github.com/VidyanandYadav/Data-science-Journey) · [Statistics Book](https://github.com/VidyanandYadav/Statistics-Book) · [Feature Selection](https://github.com/VidyanandYadav/ML-Preprocessing-Feature-Selection) · [LeetCode Practice](https://github.com/VidyanandYadav/leetcode-daily-challenges)
 
 <div align="center">
 
-<i>Progress is not about knowing everything. It's about learning something new every day.</i>
+### Let's turn interesting questions into useful systems.
 
-</div>
+[**Visit my portfolio**](https://vidyanand-portfolio.vercel.app/) · [**Explore all repositories**](https://github.com/VidyanandYadav?tab=repositories) · [**Get in touch**](mailto:deepuprince91@gmail.com)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🌐 Let's Connect & Collaborate
-
-<div align="center">
-
-I'm always interested in connecting with fellow developers, data enthusiasts, researchers, and people passionate about technology.
-
-**Let's build something meaningful together.**
-
-<br/>
-
-<a href="https://linkedin.com/in/vidyanand-yadav-481109322">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.kaggle.com/vidyanandyadav">
-  <img src="https://img.shields.io/badge/Kaggle-Let's_Learn-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-
-<a href="https://github.com/VidyanandYadav">
-  <img src="https://img.shields.io/badge/GitHub-Let's_Build-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="mailto:deepuprince91@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
-<br/>
-
-<!-- PERSONAL MOTTO -->
-<div align="center">
-
-### 💭 My Philosophy
-
-> **"Data reveals the patterns. Curiosity asks the questions. Code builds the solutions."**
-
-<br/>
-
-**Think analytically. Build intelligently. Learn continuously.**
-
-<br/>
-
-⭐ **If you find my work interesting, consider starring my repositories!**
-
-<br/>
-
-<sub>Designed with curiosity, powered by Python, and driven by data.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,40:164e63,70:0f172a,100:020617&height=140&section=footer"/>
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:164e63,100:020617&height=110&section=footer"/>
 
 </div>
