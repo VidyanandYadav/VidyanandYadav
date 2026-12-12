@@ -87,12 +87,12 @@ vidyanand:
 
 <div align="center">
 
-<img width="49%" src="https://raw.githubusercontent.com/VidyanandYadav/VidyanandYadav/output/stats.svg" alt="GitHub stats"/>
-<img width="41%" src="https://raw.githubusercontent.com/VidyanandYadav/VidyanandYadav/output/languages.svg" alt="Most committed languages"/>
+<img width="36%" src="https://raw.githubusercontent.com/VidyanandYadav/VidyanandYadav/output/stats.svg" alt="GitHub stats"/>
+<img width="36%" src="https://raw.githubusercontent.com/VidyanandYadav/VidyanandYadav/output/languages.svg" alt="Most committed languages"/>
 
-<br/><br/>
+<br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=VidyanandYadav&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+<img width="58%" src="https://streak-stats.demolab.com?user=VidyanandYadav&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 
 </div>
 
