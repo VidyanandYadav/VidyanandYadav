@@ -42,7 +42,7 @@ I'm **Vidyanand Yadav**, a final-year Computer Science & Engineering student at 
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-7C3AED?style=for-the-badge)
 
 ### Application Development
-<img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,ts,tailwind,docker" alt="FastAPI, React, Next.js, TypeScript, Tailwind, Docker"/>
+<img src="https://skillicons.dev/icons?i=fastapi,docker" alt="FastAPI, Docker"/>
 
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
